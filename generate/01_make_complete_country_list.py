@@ -14,7 +14,7 @@ def extract_all_countries():
         # Extract all countries
         all_countries = []
         for feature in data['features']:
-            country_name = feature['properties'].get('name')
+            country_name = feature['properties'].get('name_long')
             if country_name:
                 all_countries.append(country_name)
         

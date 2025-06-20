@@ -13,7 +13,7 @@ def process_geojson():
             {
                 "type": "Feature",
                 "properties": {
-                    "name": feature['properties']['name']
+                    "name": feature['properties']['name_long']
                 },
                 "geometry": feature['geometry']
             }
